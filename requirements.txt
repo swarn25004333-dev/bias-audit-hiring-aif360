@@ -1,0 +1,9 @@
+aif360>=0.6.1
+shap>=0.45.0
+scikit-learn>=1.4.0
+pandas>=2.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+jupyter>=1.0.0
+nbformat>=5.9.0
+nbconvert>=7.16.0
