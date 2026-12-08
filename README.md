@@ -82,7 +82,7 @@ To make model decisions transparent to HR teams and applicants:
 ## How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/swarngupta/bias-audit-hiring-aif360.git
+   git clone https://github.com/swarn25004333-dev/bias-audit-hiring-aif360.git
    cd bias-audit-hiring-aif360
    ```
 2. Install dependencies:
